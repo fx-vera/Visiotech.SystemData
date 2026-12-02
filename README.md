@@ -1,5 +1,6 @@
 # Visiotech.SystemData
 
+
 ## Description
 This application register periodically some system data of the local machine and store in a json file to load the data each time that the user opens the app.
 
